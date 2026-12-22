@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Yuki Nacario Portfolio</title>
+  <meta name="description" content="Modeling and creative projects by Yuki Nacario.">
+  <script>
+    /* Set the theme before the page paints so it doesn't flash */
+    try {
+      var t = localStorage.getItem("theme") ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="avatar" src="images/profile.jpg" alt="" width="46" height="46" data-fallback data-initials="YN">
+        <span>Yuki Nacario</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 class="page-title"><span class="gradient-text">Projects</span></h1>
+
+    <section aria-label="Project list">
+      <div class="grid">
+        <article class="card project-card">
+          <div class="img-wrap">
+            <img class="card-img" src="images/project1.jpg" alt="Side profile of Yuki with long curly hair in a warm-toned studio shoot" width="400" height="500" data-fallback>
+          </div>
+          <div class="card-body">
+            <span class="tag">Editorial shoot</span>
+            <h2>Golden Hour Portrait</h2>
+            <p>A warm, soft-lit studio portrait with curls, gold hair cuffs and a satin halter top.</p>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="img-wrap">
+            <img class="card-img" src="images/project2.jpg" alt="Black-and-white photo of Yuki on the runway in a dramatic spiked headpiece" width="400" height="500" data-fallback>
+          </div>
+          <div class="card-body">
+            <span class="tag">Runway</span>
+            <h2>Runway in Monochrome</h2>
+            <p>Walking a fashion show in a sculptural wide-brim headpiece and a matching shoulder piece.</p>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="img-wrap">
+            <img class="card-img" src="images/pakganern.jpg" alt="Yuki walking the runway under purple stage lights in a black gown and headpiece" width="400" height="500" data-fallback>
+          </div>
+          <div class="card-body">
+            <span class="tag">Runway</span>
+            <h2>Under the Purple Lights</h2>
+            <p>The same avant-garde look in full color, with bold makeup and a lace-trimmed black gown.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><small>&copy; 2026 Io'annah Kaye Martin Nacario &middot; made with 💜 and 🐾</small></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
