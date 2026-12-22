@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Yuki Nacario Portfolio</title>
+  <meta name="description" content="About Yuki Nacario: background, skills and interests.">
+  <script>
+    /* Set the theme before the page paints so it doesn't flash */
+    try {
+      var t = localStorage.getItem("theme") ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="avatar" src="images/profile.jpg" alt="" width="46" height="46" data-fallback data-initials="YN">
+        <span>Yuki Nacario</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 class="page-title">About <span class="gradient-text">Me</span></h1>
+
+    <section class="about-layout" aria-labelledby="bio-heading">
+      <figure>
+        <img class="profile-photo" src="images/about.jpg" alt="Yuki in a black gown and sculptural headpiece" width="240" height="300" data-fallback data-initials="Yuki">
+        <figcaption>Io'annah Kaye Martin Nacario</figcaption>
+      </figure>
+      <div>
+        <h2 id="bio-heading">Background</h2>
+        <p>Hi! I'm Io'annah Kaye Martin Nacario, though most people know me as Yuki. I grew up in the Philippines, and I've always been happiest with a book in my hands or a story to write.</p>
+        <p>That love for words led me to student journalism, and wanting to make a difference led me to student leadership. Outside of all that, I model for fun, and I'm always up for a creative shoot or a runway.</p>
+        <ul class="facts">
+          <li><strong>Age:</strong> 21</li>
+          <li><strong>From:</strong> The Philippines</li>
+          <li><strong>Favorite color:</strong> Purple, obviously 💜</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">What I Do</h2>
+      <ul class="chips">
+        <li>Writing</li>
+        <li>Journalism</li>
+        <li>Student Leadership</li>
+        <li>Event Organizing</li>
+        <li>Modeling</li>
+        <li>Public Speaking</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="interests-heading">
+      <h2 id="interests-heading">Interests</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="icon" aria-hidden="true">📚</span>
+          <h3>Reading</h3>
+          <p>Getting lost in a good book is my favorite way to spend a quiet day.</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">✍️</span>
+          <h3>Writing</h3>
+          <p>Stories, articles, thoughts at 2 AM. If it has words, I'm writing it.</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🐱</span>
+          <h3>Cats</h3>
+          <p>I love cats. Every cat. All of them. No further questions.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><small>&copy; 2026 Io'annah Kaye Martin Nacario &middot; made with 💜 and 🐾</small></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
